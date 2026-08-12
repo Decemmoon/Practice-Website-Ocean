@@ -1,0 +1,45 @@
+html {}
+
+body {
+    font-size: 1.2rem;
+    background-color:#00001a;
+    background-image:url("https://media.istockphoto.com/id/1196030363/photo/abstract-underwater-background-with-sunbeams.jpg?s=612x612&w=0&k=20&c=kcRKyAlotI9o8KRXgve2TNbWCcfEQhJpyMJNmWZGeQA=");
+    background-size: 100%;
+    background-repeat:no-repeat;
+}
+
+h1 {
+    text-align:center;
+    color:lightcyan;
+    margin: 3rem;
+    margin-top: 6rem;
+}
+
+#card {
+    display:grid;
+}
+
+.parag {
+    background-color: cornflowerblue;
+    text-align:center;
+    width:80vw;
+    margin:auto;
+    padding:0.5rem;
+
+    grid-area:1/1;
+    transform: translateY(-150%); 
+    opacity:0%;
+    transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+}
+
+.active {
+    display: block;
+
+    opacity:100%;
+    transform: translateX(0%);
+}
+
+button {
+    display:block;
+    margin: auto;
+}
